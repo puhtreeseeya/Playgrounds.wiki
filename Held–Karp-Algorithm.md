@@ -3,13 +3,16 @@ The Held-Karp algorithm is most famously used to solve the traveling salesman pr
 Before I delve into the Help-Karp algorithm, I want to touch base on the naive solution. Since we want to travel from our 
 starting city to ALL the other cities at most once and then back, we should get a path like this : 
 C0 --> {C1, C2, ... Cn-1} --> C0. 
+
 ![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/TSP-naive-diagram.png)
+
 
 For a complete graph we can see the naive algorithm is quite inefficient because at the first level of the recursive call it is branching into n-1 cities and the next level branches to the remaining n-2 and so on and so forth making it an O(n!) algorithm. 
 
 So let's say we have a complete graph of 4 vertices and let vertex A be our starting and ending vertex. 
 Then we know our path has to be A --> {B, C, D} --> A.
  
+
 <a href="url"><img src="https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/naive-vs-karp.jpg" align="left" height="500" width="300" ></a>
 
 Let's look at our naive solution. We can see from a high level that when we branch from A->(B->D) and A->C->(B->D) we are essentially computing B->D twice. This means that our algorithm is inefficient. Because these calculations take place on different branches during our recursive calls, we don't have access to the answers. We are recomputing a lot of calculations that we may have already computed during previous recursive calls. 
