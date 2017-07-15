@@ -18,14 +18,22 @@ Then we know our path has to be A --> {B, C, D} --> A with each recursive call t
 A --> {B, C, D} --> A
 
 A --> B --> {C, D} --> A
+
 A --> C --> {B, D} --> A
+
 A --> D --> {B, C} --> A
 
-A --> B --> C --> {D} --> A 
+
+A --> B --> C --> {D} --> A
+ 
 A --> B --> D --> {C} --> A 
 
+
 A --> C --> B --> {D} --> A
+
 A --> C --> D --> {B} --> A
 
+
 A --> D --> B --> {C} --> A
+
 A --> D --> C --> {B} --> A
