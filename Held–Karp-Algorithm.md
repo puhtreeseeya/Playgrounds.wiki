@@ -11,31 +11,4 @@ For a complete graph we can see the naive algorithm is quite inefficient we the 
 So let's say we have a complete graph of 4 vertices and let vertex A be our starting and ending vertex. 
 Then we know our path has to be A --> {B, C, D} --> A with each recursive call traveling to the our subset. 
  
-A --> {B, C, D} --> A
-
-First set of recursive calls 
-
-A --> B --> {C, D} --> A
-
-A --> C --> {B, D} --> A
-
-A --> D --> {B, C} --> A
-
-Second set of Recursive Calls
-
-A --> B --> C --> {D} --> A
- 
-A --> B --> D --> {C} --> A 
-
-
-A --> C --> B --> {D} --> A
-
-A --> C --> D --> {B} --> A
-
-
-A --> D --> B --> {C} --> A
-
-A --> D --> C --> {B} --> A
-
-Third Set of Recursive Calls: Theres another set of recursive calls that the program will make but it's kind of obvious and 
-tedious to write it out. Can you figure out what they would be? 
+![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/naive-vs-karp.jpg)
