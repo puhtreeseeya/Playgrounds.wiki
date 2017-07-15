@@ -15,6 +15,10 @@ Then we know our path has to be A --> {B, C, D} --> A with each recursive call t
 
 Let's look at our naive solution. We can see from a high level that when we branch from A->(B->D) and A->C->(B->D) we are essentially computing B->D twice. This means that our algorithm is inefficient. Because these calculations take place on different branches during our recursive calls, we don't have access to the answers. We are recomputing a lot of calculations that we may have already computed during previous recursive calls. 
 
-The way Help-Karp algorithm proposes to solve this inefficiency is by flipping our recursive tree up-side down. For our complete graph we know that A must travel to all other vertices at most once and then return to A. This path can take the form of any permutation of the middle 3 vertices. Holding for A, there can be 3! different routes. I don't want to enumerate all of them but we know that the last vertex before returning to A can either be 'B', 'C', or 'D'
+The way Help-Karp algorithm proposes to solve this inefficiency is by flipping our recursive tree up-side down. For our complete graph we know that A must travel to all other vertices at most once and then return to A. This path can take the form of any permutation of the middle 3 vertices. Holding for A, there can be 3! different routes. I don't want to enumerate all of them but we know that the last vertex before returning to A can either be a 'B', 'C', or 'D'
 (such as A->v1->v2->B->A, A->v1->v2->C->A, A->v1->v2->D->A). 
+
+The algorithm works backwards so instead of recursing from one starting vertex we recurse from (n-1) second to last vertices. If we compare our naive and help-karp models we see that at places where we branch off into multiple recursive calls in our naive model, we are combining them in our help-karp model. Why do we do this? Well, let's look at the right most vertices at the last level of our naive tree (So we are looking at a 'C' with a number 2 underneth and a 'B' with 1 underneath). 
+
+
 
