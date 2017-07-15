@@ -8,5 +8,22 @@ C0 --> {C1, C2, ... Cn-1} --> C0. We recurse on N-1 cities before returning to C
 
 For a complete graph we can see the naive algorithm is quite inefficient we the first recursive call recursing on n-1 cities and the next on n-2 and so on and so forth making it an O(n!) algorithm. 
 
-So lets say we have a complete graph on 4 vertices 
+
 ![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/K4-labeled.png)
+
+So let's say we have a complete graph of 4 vertices and let vertex A be our starting and ending vertex. 
+Then we know our path has to be A --> {B, C, D} --> A with each recursive call traveling to the our subset. 
+A --> {B, C, D} --> A
+
+A --> B --> {C, D} --> A
+A --> C --> {B, D} --> A
+A --> D --> {B, C} --> A
+
+A --> B --> C --> {D} --> A 
+A --> B --> D --> {C} --> A 
+
+A --> C --> B --> {D} --> A
+A --> C --> D --> {B} --> A
+
+A --> D --> B --> {C} --> A
+A --> D --> C --> {B} --> A
