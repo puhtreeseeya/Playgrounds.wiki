@@ -12,3 +12,9 @@ So let's say we have a complete graph of 4 vertices and let vertex A be our star
 Then we know our path has to be A --> {B, C, D} --> A with each recursive call traveling to the our subset. 
  
 <a href="url"><img src="https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/naive-vs-karp.jpg" align="left" height="500" width="300" ></a>
+
+Let's look at our naive solution. We can see from a high level that when we branch from A->(B->D) and A->C->(B->D) we are essentially computing B->D twice. This means that our algorithm is inefficient. Because these calculations take place on different branches during our recursive calls, we don't have access to the answers. We are recomputing a lot of calculations that we may have already computed during previous recursive calls. 
+
+The way Help-Karp algorithm proposes to solve this inefficiency is by flipping our recursive tree up-side down. For our complete graph we know that A must travel to all other vertices at most once and then return to A. This path can take the form of any permutation of the middle 3 vertices. Holding for A, there can be 3! different routes. I don't want to enumerate all of them but we know that the last vertex before returning to A can either be 'B', 'C', or 'D'
+(such as A->v1->v2->B->A, A->v1->v2->C->A, A->v1->v2->D->A). 
+
