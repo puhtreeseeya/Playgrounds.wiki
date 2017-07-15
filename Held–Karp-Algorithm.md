@@ -4,4 +4,4 @@ Before I delve into the Help-Karp algorithm, I want to touch base on the naive s
 starting city to ALL the other cities at most once and then back essentially we should get a path like this : 
 C0 --> {C1, C2, ... Cn-1} --> C0. We recurse on N-1 cities before returning to C0 and each recursive call returns the minimum distance from subsequent cities. 
 
-![](https://drive.google.com/file/d/0B083ia75DWX3UGxVb0dPSkl6dzA/view?usp=sharing)
+![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/TSP-naive-diagram.png)
