@@ -1,0 +1,7 @@
+The Held-Karp algorithm is most famously used to solve the traveling salesman problem. The traveling salesman problem is a graph theory problem where there is a traveling salesman who wants to visit every city once starting from a particular city and ending back at that city. He wants to do this while minimizing his travel distance/time. This is best represented as a weighted undirected graph. Essentially we are finding all the different possible hamiltonian cycles and picking the best one or the one with the least distance. 
+
+Before I delve into the Help-Karp algorithm, I want to touch base on the naive solution. Since we want to travel from our 
+starting city to ALL the other cities at most once and then back essentially we should get a path like this : 
+C0 --> {C1, C2, ... Cn-1} --> C0. We recurse on N-1 cities before returning to C0 and each recursive call returns the minimum distance from subsequent cities. 
+
+![](https://drive.google.com/file/d/0B083ia75DWX3UGxVb0dPSkl6dzA/view?usp=sharing)
