@@ -7,3 +7,6 @@ C0 --> {C1, C2, ... Cn-1} --> C0. We recurse on N-1 cities before returning to C
 ![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/TSP-naive-diagram.png)
 
 For a complete graph we can see the naive algorithm is quite inefficient we the first recursive call recursing on n-1 cities and the next on n-2 and so on and so forth making it an O(n!) algorithm. 
+
+So lets say we have a complete graph on 4 vertices 
+![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/K4-labeled.png)
