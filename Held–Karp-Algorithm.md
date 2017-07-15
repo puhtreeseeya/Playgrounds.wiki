@@ -5,3 +5,5 @@ starting city to ALL the other cities at most once and then back essentially we 
 C0 --> {C1, C2, ... Cn-1} --> C0. We recurse on N-1 cities before returning to C0 and each recursive call returns the minimum distance from subsequent cities. 
 
 ![](https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/TSP-naive-diagram.png)
+
+For a complete graph we can see the naive algorithm is quite inefficient we the first recursive call recursing on n-1 cities and the next on n-2 and so on and so forth making it an O(n!) algorithm. 
