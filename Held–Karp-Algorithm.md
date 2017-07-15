@@ -11,4 +11,4 @@ For a complete graph we can see the naive algorithm is quite inefficient we the 
 So let's say we have a complete graph of 4 vertices and let vertex A be our starting and ending vertex. 
 Then we know our path has to be A --> {B, C, D} --> A with each recursive call traveling to the our subset. 
  
-<a href="url"><img src="https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/naive-vs-karp.jpg" align="left" height="48" width="48" ></a>
+<a href="url"><img src="https://github.com/puhtreeseeya/Playgrounds/blob/master/Assets/naive-vs-karp.jpg" align="left" height="500" width="300" ></a>
